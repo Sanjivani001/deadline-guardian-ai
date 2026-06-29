@@ -1,8 +1,21 @@
+# Environment files
+.env
+.env.local
+.env.production
+
+# Firebase / Google configs
+firebase-applet-config.json
+secrets.json
+
+# Node modules
 node_modules/
-build/
+
+# Build folders
 dist/
-coverage/
-.DS_Store
+build/
+.next/
+
+# Logs
 *.log
-.env*
-!.env.example
+
+
